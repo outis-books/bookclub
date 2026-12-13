@@ -48,6 +48,19 @@ h1 { font-family: 'Noto Serif KR', serif; font-size: 34px; font-weight: 400; lin
 .big-label { font-family: "Noto Serif KR", serif; font-size: 25px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; margin: 52px 0 18px; padding-left: 14px; border-left: 6px solid currentColor; }
 .lab-about { color: #8A5A16; }
 .lab-brick { color: #9E3D62; }
+.lab-meet { color: #3E6B5A; }
+.meets { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.meet { display: block; text-decoration: none; color: #222; background: #fff; border: 1px solid rgba(0,0,0,.07); border-top: 6px solid #8A5A16; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(0,0,0,.05); transition: transform .15s; }
+.meet:hover { transform: translateY(-2px); }
+.meet.m-yh { border-top-color: #3E6B5A; }
+.meet.m-on { border-top-color: #9E3D62; } .meet.m-on .go { color: #9E3D62; }
+.meet.wide { margin-top: 14px; background: #F3F7F4; }
+.meet .mk { display: block; font-family: 'DM Mono', monospace; font-size: 11px; color: #999; letter-spacing: .08em; }
+.meet b { display: block; font-family: 'Noto Serif KR', serif; font-weight: 500; font-size: 20px; margin: 4px 0 6px; }
+.meet .md { display: block; font-size: 13.5px; color: #666; line-height: 1.7; }
+.meet .go { display: block; margin-top: 10px; font-size: 13px; font-weight: 700; color: #8A5A16; }
+.meet.m-yh .go { color: #3E6B5A; }
+@media (max-width: 680px) { .meets { grid-template-columns: 1fr; } }
 @media (max-width: 680px) { .big-label { font-size: 22px; margin-top: 44px; } }
 .card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
 .no { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.08em; font-weight: 500; color: #fff; background: var(--accent); border-radius: 100px; padding: 3px 11px; }
@@ -124,7 +137,13 @@ h1 { font-family: 'Noto Serif KR', serif; font-size: 34px; font-weight: 400; lin
 </div>
 </div>
 
-<h2 class="big-label lab-brick">벽돌책 완독 챌린지</h2>
+<h2 class="big-label lab-meet">우티스의 북살롱, 두 모임</h2>
+<div class="meets">
+<a class="meet m-on" href="#brick"><span class="mk">온라인</span><b>벽돌책 완독 챌린지</b><span class="md">두꺼운 책을 하루 한 챕터씩, 끝까지 · 지금 7기 『코스모스』</span><span class="go">기수별 자료 보기 ↓</span></a>
+<a class="meet m-off" href="salon-offline.html"><span class="mk">오프라인 · 해운대</span><b>해운대 오프 모임</b><span class="md">얼굴 보고 만나는 우티스의 북살롱 · 11월 30일 첫 모임 · 12월 28일 『자두』</span><span class="go">후기와 자료 보기 → <small style="font-weight:400;color:#999">(자료 정리 중)</small></span></a>
+</div>
+<a class="meet m-yh wide" href="yeonguhoe.html"><span class="mk">함께할 분을 기다립니다</span><b>도서연구회</b><span class="md">독서모임을 열고 싶은 분들과 함께 읽고 공부하는 모임입니다. 저도 회원으로 함께하고 있습니다 · 『질문하는 독서의 힘』, 『책 읽어주는 남자』</span><span class="go">자료와 참여 안내 → <small style="font-weight:400;color:#999">(자료 정리 중)</small></span></a>
+<h2 class="big-label lab-brick" id="brick">벽돌책 완독 챌린지</h2>
 <p class="subtitle brick-sub">벽돌책을 하루 한 챕터씩, 끝까지.</p>
 <p class="intro brick-intro">
 두꺼워서 혼자서는 끝까지 못 가는 책들이 있습니다. 그런 책만 골라 여럿이 함께 걷습니다.
@@ -208,17 +227,6 @@ h1 { font-family: 'Noto Serif KR', serif; font-size: 34px; font-weight: 400; lin
 <h2><a href="don-quixote.html">돈키호테</a></h2>
 <p class="by">세르반테스 · 열린책들 · 전 2권 126장 · 2026. 1. 5 ~ 3. 19</p>
 <p class="note">기사도의 시대가 끝난 자리에서, 끝까지 믿기를 택한 사람의 이야기. 하루 두 장, 열 주.</p>
-</div>
-</div>
-<p class="section-label">그 밖의 모임</p>
-<div class="other">
-<div>
-<h3>도서연구회</h3>
-<p class="by">독서모임을 열고 싶은 분들과 함께 읽고 공부합니다 · 함께 읽은 책 『질문하는 독서의 힘』, 『책 읽어주는 남자』</p>
-</div>
-<div>
-<h3>해운대 오프 모임</h3>
-<p class="by">얼굴 보고 만나는 우티스의 북살롱 · 11월 30일 첫 모임 · 12월 28일 『자두』</p>
 </div>
 </div>
 <p class="footnote">
